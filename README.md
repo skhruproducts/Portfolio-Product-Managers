@@ -1,4 +1,4 @@
-# Use Case Creation for Product Managers
+# Case Study Creation for Product Managers
 
 A reusable [Agent Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) that helps product managers write portfolio case studies that show **product judgment**.
 
